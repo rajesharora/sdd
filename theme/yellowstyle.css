@@ -1,0 +1,19 @@
+body {
+    background-color: yellow;
+}
+
+div {
+    margin: 50px 250px;
+    width: 60%;
+    /* border: 3px solid #73AD21; */
+    padding: 10px;
+}
+
+label {
+    color: black;
+    padding: 8px;
+}
+
+input {
+    width: 200px;
+}

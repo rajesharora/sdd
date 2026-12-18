@@ -1,0 +1,20 @@
+.textbox_full {
+  width: 100%;
+  
+}
+.textbox_large {
+  width: 80%; 
+}
+
+.textbox_medium {
+  width: 60%;
+ 
+  }
+.textbox_small {
+  width: 40%;
+ 
+  }
+.textbox_xsmall {
+  width: 20%;
+  
+  }
